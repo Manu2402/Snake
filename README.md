@@ -81,7 +81,7 @@ There are no automated tests, since the project predates that habit for me. I de
 
 ### What I'd change
 
-Today I would reverse the fixed-array decision immediately. I left it in because it shows where I was at the time.
+I would reverse the fixed-array decision immediately today, but it's a fair snapshot of where I was at the time.
 
 ## License & credits
 
